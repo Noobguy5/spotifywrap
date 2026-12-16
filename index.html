@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0b11" />
+  <title>SHRITI WRAPPED 2026 — Made by Piyu</title>
+  <meta name="description" content="Shriti Wrapped 2026: a playful annual recap made by Piyu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app" data-tone="dark">
+    <!-- Top story progress -->
+    <nav class="progress" id="progress" aria-label="Chapters"></nav>
+
+    <main class="stage" id="stage">
+
+      <!-- 1 · INTRO -->
+      <section class="slide slide-intro active" data-slide="0" data-tone="dark" aria-label="Introduction">
+        <div class="bg-art" aria-hidden="true">
+          <span class="intro-grid"></span>
+          <span class="glow g1"></span>
+          <span class="glow g2"></span>
+          <span class="spark sp1">✦</span>
+          <span class="spark sp2">✦</span>
+          <span class="spark sp3">✧</span>
+          <span class="doodle-ring"></span>
+        </div>
+        <div class="inner intro-inner">
+          <p class="intro-kicker"><span class="dot"></span> Annual recap · Vol. 01</p>
+          <div class="ilines">
+            <p class="iline il1">2026 was a year.</p>
+            <p class="iline il2">A loud, chaotic, <b>pretty great</b> year.</p>
+          </div>
+          <h1 class="hero" aria-label="Shriti Wrapped 2026">
+            <span class="hero-name" id="hero-name"></span>
+            <span class="hero-row2">
+              <span class="hero-wrapped">Wrapped</span>
+              <span class="hero-year">2026</span>
+            </span>
+          </h1>
+          <p class="intro-credit">Made by <strong>Piyu</strong>, with zero chill.</p>
+          <button class="cta interactive" id="start-btn" type="button">
+            Unwrap it
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+              <span class="mq">Shriti Wrapped 2026 ✦ The Annual Recap ✦ Made by Piyu ✦ Zero Chill ✦ 100% Fictional Stats ✦</span>
+              <span class="mq">Shriti Wrapped 2026 ✦ The Annual Recap ✦ Made by Piyu ✦ Zero Chill ✦ 100% Fictional Stats ✦</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 · NUMBERS -->
+      <section class="slide slide-numbers" data-slide="1" data-tone="dark" aria-label="Shriti in numbers">
+        <div class="bg-art" aria-hidden="true">
+          <span class="num-ghost">2026</span>
+          <span class="num-dots"></span>
+          <span class="spark sp1">✦</span>
+          <span class="spark sp2">✦</span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker light">Chapter 01 · The Data</span>
+            <h2 class="sec-title">Shriti, <em>by the numbers</em></h2>
+          </header>
+          <div class="stats-grid" id="stats-grid"></div>
+          <p class="fineprint">*Numbers are 100% fictional. The vibes are 100% real.</p>
+        </div>
+      </section>
+
+      <!-- 3 · TRAITS -->
+      <section class="slide slide-traits" data-slide="2" data-tone="light" aria-label="Top personality traits">
+        <div class="bg-art" aria-hidden="true">
+          <span class="trait-stamp">TOP<br>5</span>
+          <span class="trait-line tl1"></span>
+          <span class="trait-line tl2"></span>
+          <span class="spark sp1">✦</span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker dark">Chapter 02 · The Personality</span>
+            <h2 class="sec-title">Top 5 <em>traits</em></h2>
+          </header>
+          <div class="traits-layout">
+            <ol class="traits-list" id="traits-list"></ol>
+            <figure class="traits-photo" id="traits-photo">
+              <span class="tape tape-top"></span>
+              <div class="photo-frame" id="trait-photo"></div>
+              <figcaption class="photo-tag" id="trait-caption"></figcaption>
+            </figure>
+          </div>
+          <p class="hint">Tap a trait to put it in the spotlight</p>
+        </div>
+      </section>
+
+      <!-- 4 · HIGHLIGHT REEL -->
+      <section class="slide slide-reel" data-slide="3" data-tone="light" aria-label="Highlight reel">
+        <div class="bg-art" aria-hidden="true">
+          <span class="reel-ring"></span>
+          <span class="spark sp1">✦</span>
+          <span class="spark sp2">✦</span>
+          <span class="spark sp3">✧</span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker ink-pill">Chapter 03 · The Reel</span>
+            <h2 class="sec-title">The <em>highlight</em> reel</h2>
+          </header>
+          <div class="collage" id="collage-grid"></div>
+          <p class="hint light">Tap a photo to blow it up</p>
+        </div>
+      </section>
+
+      <!-- 5 · SOUNDTRACK -->
+      <section class="slide slide-music" data-slide="4" data-tone="dark" aria-label="Her soundtrack">
+        <div class="bg-art" aria-hidden="true">
+          <span class="glow g1"></span>
+          <span class="glow g2"></span>
+          <span class="spark sp1">✦</span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker light">Chapter 04 · The Playlist</span>
+            <h2 class="sec-title">Her <em>soundtrack</em></h2>
+          </header>
+          <div class="music-layout">
+            <div class="deck" id="deck">
+              <div class="vinyl" id="vinyl" aria-hidden="true">
+                <span class="vinyl-label" id="vinyl-label">♪</span>
+              </div>
+              <div class="deck-info">
+                <span class="deck-kicker" id="deck-status">On the turntable</span>
+                <p class="deck-title" id="deck-title">Pick a track</p>
+                <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="tracks" id="tracks-container"></div>
+          </div>
+          <p class="hint light">Press play. The volume is your call.</p>
+        </div>
+      </section>
+
+      <!-- 6 · AWARDS -->
+      <section class="slide slide-awards" data-slide="5" data-tone="light" aria-label="Awards of the year">
+        <div class="bg-art" aria-hidden="true">
+          <span class="awards-ring"></span>
+          <span class="awards-star s1">★</span>
+          <span class="spark sp1">✦</span>
+          <span class="spark sp2">✦</span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker dark">Chapter 05 · The Ceremony</span>
+            <h2 class="sec-title">Awards of <em>the year</em></h2>
+          </header>
+          <div class="awards-grid" id="awards-list"></div>
+          <p class="hint">Tap a card to stamp it</p>
+        </div>
+      </section>
+
+      <!-- 7 · MESSAGE -->
+      <section class="slide slide-message" data-slide="6" data-tone="light" aria-label="A note from Piyu">
+        <div class="bg-art" aria-hidden="true">
+          <span class="msg-blob b1"></span>
+          <span class="msg-blob b2"></span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker dark">Chapter 06 · The Sincere Part</span>
+            <h2 class="sec-title">A note <em>from Piyu</em></h2>
+          </header>
+          <article class="letter" id="letter">
+            <span class="tape tape-top"></span>
+            <div class="letter-meta"><span>Dec 2026</span><span>For: Shriti</span></div>
+            <div class="letter-body" id="letter-body"></div>
+            <div class="letter-sign" id="letter-sig"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 8 · FINAL CARD -->
+      <section class="slide slide-final" data-slide="7" data-tone="dark" aria-label="Your wrapped card">
+        <div class="bg-art" aria-hidden="true">
+          <span class="glow g1"></span>
+          <span class="glow g2"></span>
+          <span class="spark sp1">✦</span>
+          <span class="spark sp2">✧</span>
+        </div>
+        <div class="inner">
+          <header class="sec-head">
+            <span class="kicker light">Chapter 07 · The Keepsake</span>
+            <h2 class="sec-title">Your <em>wrapped card</em></h2>
+          </header>
+          <div class="wrap-card" id="summary-card">
+            <div class="wc-top">
+              <span class="wc-brand">Shriti<br><em>Wrapped</em> 2026</span>
+              <div class="wc-avatar" id="summary-avatar"><span class="av-fallback">S</span></div>
+            </div>
+            <p class="wc-tagline">One year. One legend. Zero normal behaviour.</p>
+            <div class="wc-grid">
+              <div class="wc-block">
+                <h3>By the numbers</h3>
+                <ul id="summary-stats"></ul>
+              </div>
+              <div class="wc-block">
+                <h3>Top traits</h3>
+                <ul id="summary-traits"></ul>
+              </div>
+              <div class="wc-block wide">
+                <h3>This year's awards</h3>
+                <div class="wc-chips" id="summary-awards"></div>
+              </div>
+            </div>
+            <div class="wc-foot"><span>Made by Piyu</span><span class="wc-stamp">2026</span></div>
+          </div>
+          <div class="final-actions">
+            <button class="btn primary interactive" id="save-png-btn" type="button">Save card as PNG</button>
+            <button class="btn ghost interactive" id="replay-btn" type="button">↺ Replay</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom HUD -->
+    <div class="hud">
+      <button class="hud-btn interactive" id="prev-btn" type="button" aria-label="Previous chapter">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </button>
+      <div class="hud-count" id="counter">01 / 08</div>
+      <button class="hud-btn interactive" id="next-btn" type="button" aria-label="Next chapter">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lb-stage">
+      <button class="lb-close" id="lb-close" type="button" aria-label="Close photo viewer">✕</button>
+      <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous photo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Next photo">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <div class="lb-media" id="lb-media"></div>
+      <div class="lb-caption" id="lb-caption"></div>
+      <div class="lb-count" id="lb-count"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
